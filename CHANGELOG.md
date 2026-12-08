@@ -108,7 +108,7 @@ Changes currently being developed.
   - Displays verified blood group, real-time medical eligibility status (`/eligibility/me`), completed donation counts, emergency donor availability toggle (`PUT /auth/me`), registered camps, and donation history log.
 - **Navbar & Navigation Refactor** (`src/components/Navbar.tsx`, `src/routes/index.tsx`):
   - Integrated `useAuth()` into `Navbar`: displays "Sign In" and "Register" when unauthenticated, and "Profile", "Notifications" (with live unread badge), "Dashboard", and "Logout" when authenticated.
-  - Updated landing page call-to-actions to route directly to `/register` and `/camps`.
++  - Updated landing page call-to-actions to route directly to `/register` and `/camps`.
 - **Verification & Build**:
   - Successfully executed full Vite + Nitro production build (`npm run build`) with zero TypeScript or route compilation errors.
   - Full backend test suites re-verified: `test_security.js` (40 passed), `test_analytics.js` (35 passed), `test_donation_tracking.js` (77 passed).

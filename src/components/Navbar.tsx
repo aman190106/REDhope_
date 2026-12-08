@@ -170,9 +170,23 @@ export function Navbar({ solid = true }: NavbarProps) {
           aria-expanded={open}
           onClick={() => setOpen((o) => !o)}
         >
-          <i className={`fas ${open ? "fa-times" : "fa-bars"}`} />
+          <i className="fas fa-bars" />
         </button>
         <ul className={`nav-menu${open ? " active" : ""}`}>
+          {/* Drawer header with logo + close button — mobile only */}
+          <li className="nav-menu-header">
+            <span className="nav-menu-logo">
+              RED<span>hope</span>
+            </span>
+            <button
+              type="button"
+              className="nav-menu-close"
+              aria-label="Close navigation menu"
+              onClick={() => setOpen(false)}
+            >
+              <i className="fas fa-times" />
+            </button>
+          </li>
           {navLinks.map((l) => (
             <li key={l.to}>
               <Link

@@ -277,6 +277,11 @@ a { color: inherit; }
   margin-left: auto;
   flex-wrap: nowrap;
 }
+/* Hide drawer-only elements on desktop */
+.nav-menu li.nav-menu-header,
+.nav-menu-close {
+  display: none;
+}
 .nav-menu li {
   white-space: nowrap;
   display: inline-flex;
@@ -906,6 +911,42 @@ a { color: inherit; }
     padding: 10px 14px;
     border-radius: 8px;
     font-size: 15px;
+  }
+  /* Drawer header row (logo + close button) */
+  .nav-menu li.nav-menu-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 4px 12px;
+    margin-bottom: 4px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .nav-menu-logo {
+    font-size: 22px;
+    font-weight: 900;
+    color: #fff;
+    letter-spacing: -0.5px;
+  }
+  .nav-menu-logo span {
+    color: var(--accent, #e63946);
+  }
+  .nav-menu-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.15s;
+  }
+  .nav-menu-close:hover {
+    background: rgba(255, 255, 255, 0.18);
   }
 }
 
